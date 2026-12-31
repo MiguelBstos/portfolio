@@ -404,43 +404,200 @@ details p {
     }
 }
 
-.tags+h3{margin-top:.5rem}
-h3+.tags{margin-top:.8rem}
+.tags+h3 {
+    margin-top: .5rem
+}
 
-h1 mark{color:inherit;background:linear-gradient(transparent 65%,var(--l) 65%,var(--l) 92%,transparent 92%)}
+h3+.tags {
+    margin-top: .8rem
+}
+
+h1 mark {
+    color: inherit;
+    background: linear-gradient(transparent 65%, var(--l) 65%, var(--l) 92%, transparent 92%)
+}
 
 
-.topo{position:sticky;top:0;z-index:10;background:#fffffff0;border-bottom:1px solid #e3e5e7}
-.topo::after{content:"";position:absolute;left:0;bottom:-1px;height:3px;width:var(--lido,0%);background:var(--l)}
-.topo nav{align-items:center;padding-block:.8rem;gap:1rem}
-.marca,.topo .marca{display:flex;align-items:center;gap:.7rem;margin:0;line-height:1.25}
-.marca span{display:grid;place-items:center;width:44px;height:44px;background:var(--t);color:var(--l);font-weight:800;border-radius:12px;transition:rotate .3s}
-.marca:hover span{rotate:-8deg}
-.marca b{display:block}
-.marca small{display:flex;align-items:center;gap:.4rem;color:#4b535b;font-size:.75rem}
-.marca small::before{content:"";width:8px;height:8px;border-radius:50%;background:#1fa35b;animation:pulsar 2s infinite}
-@keyframes pulsar{50%{box-shadow:0 0 0 5px #1fa35b33}}
-.menu{display:flex;align-items:center;flex-wrap:wrap;gap:.3rem}
-.topo .menu a{margin:0;padding:.5rem .9rem;border-radius:99px;font-weight:600}
-.menu a:hover{background:var(--c)}
-.topo .menu .chamar{background:var(--t);color:#fff}
-html{scroll-padding-top:6rem}
-@media(prefers-reduced-motion:reduce){.marca small::before{animation:none}}
+.topo {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: #fffffff0;
+    border-bottom: 1px solid #e3e5e7
+}
 
-header{padding-block:3rem}
-section{padding-block:3.5rem}
-.faixa{overflow:hidden;background:var(--t);color:var(--l);padding:1rem 0;font-weight:800;font-size:1.3rem;white-space:nowrap}
-.faixa div{display:flex;width:max-content;animation:correr 20s linear infinite}
-@keyframes correr{to{translate:-50% 0}}
-.topo{background:#fff}
-@media(prefers-reduced-motion:reduce){.faixa div{animation:none}}
-.faixa div{animation-duration:80s}
+.topo::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -1px;
+    height: 3px;
+    width: var(--lido, 0%);
+    background: var(--l)
+}
 
-.topo{transform:translateZ(0)}
-.topo::after{width:100%;transform-origin:left;transform:scaleX(var(--lido,0))}
-@media(max-width:500px){
-  .topo nav{padding-block:.5rem;gap:.4rem}
-  .marca small{display:none}
-  .marca span{width:36px;height:36px}
-  .topo .menu a{padding:.3rem .7rem;font-size:.9rem}
+.topo nav {
+    align-items: center;
+    padding-block: .8rem;
+    gap: 1rem
+}
+
+.marca,
+.topo .marca {
+    display: flex;
+    align-items: center;
+    gap: .7rem;
+    margin: 0;
+    line-height: 1.25
+}
+
+.marca span {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    background: var(--t);
+    color: var(--l);
+    font-weight: 800;
+    border-radius: 12px;
+    transition: rotate .3s
+}
+
+.marca:hover span {
+    rotate: -8deg
+}
+
+.marca b {
+    display: block
+}
+
+.marca small {
+    display: flex;
+    align-items: center;
+    gap: .4rem;
+    color: #4b535b;
+    font-size: .75rem
+}
+
+.marca small::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #1fa35b;
+    animation: pulsar 2s infinite
+}
+
+@keyframes pulsar {
+    50% {
+        box-shadow: 0 0 0 5px #1fa35b33
+    }
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .3rem
+}
+
+.topo .menu a {
+    margin: 0;
+    padding: .5rem .9rem;
+    border-radius: 99px;
+    font-weight: 600
+}
+
+.menu a:hover {
+    background: var(--c)
+}
+
+.topo .menu .chamar {
+    background: var(--t);
+    color: #fff
+}
+
+html {
+    scroll-padding-top: 6rem
+}
+
+@media(prefers-reduced-motion:reduce) {
+    .marca small::before {
+        animation: none
+    }
+}
+
+header {
+    padding-block: 3rem
+}
+
+section {
+    padding-block: 3.5rem
+}
+
+.faixa {
+    overflow: hidden;
+    background: var(--t);
+    color: var(--l);
+    padding: 1rem 0;
+    font-weight: 800;
+    font-size: 1.3rem;
+    white-space: nowrap
+}
+
+.faixa div {
+    display: flex;
+    width: max-content;
+    animation: correr 20s linear infinite
+}
+
+@keyframes correr {
+    to {
+        translate: -50% 0
+    }
+}
+
+.topo {
+    background: #fff
+}
+
+@media(prefers-reduced-motion:reduce) {
+    .faixa div {
+        animation: none
+    }
+}
+
+.faixa div {
+    animation-duration: 80s
+}
+
+.topo {
+    transform: translateZ(0)
+}
+
+.topo::after {
+    width: 100%;
+    transform-origin: left;
+    transform: scaleX(var(--lido, 0))
+}
+
+@media(max-width:500px) {
+    .topo nav {
+        padding-block: .5rem;
+        gap: .4rem
+    }
+
+    .marca small {
+        display: none
+    }
+
+    .marca span {
+        width: 36px;
+        height: 36px
+    }
+
+    .topo .menu a {
+        padding: .3rem .7rem;
+        font-size: .9rem
+    }
 }

@@ -12,17 +12,17 @@ andamento.querySelectorAll('button').forEach(b => b.onclick = () => {
   andamento.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
 });
 
-const topo=document.querySelector('.topo');
-let esperando=false;
-addEventListener('scroll',()=>{
-  if(esperando)return;
-  esperando=true;
-  requestAnimationFrame(()=>{
-    const total=document.documentElement.scrollHeight-innerHeight;
-    topo.style.setProperty('--lido',total>0?scrollY/total:0);
-    esperando=false;
+const topo = document.querySelector('.topo');
+let esperando = false;
+addEventListener('scroll', () => {
+  if (esperando) return;
+  esperando = true;
+  requestAnimationFrame(() => {
+    const total = document.documentElement.scrollHeight - innerHeight;
+    topo.style.setProperty('--lido', total > 0 ? scrollY / total : 0);
+    esperando = false;
   });
-},{passive:true});
+}, { passive: true });
 
 
 
