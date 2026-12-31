@@ -1,0 +1,446 @@
+@font-face {
+    font-family: M;
+    src: url(font.woff2);
+    font-weight: 200 800
+}
+
+:root {
+    --t: #101418;
+    --c: #f3f4f2;
+    --l: #e8b931
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0
+}
+
+html {
+    scroll-behavior: smooth
+}
+
+body {
+    font: 400 1.05rem/1.6 M, Arial, sans-serif;
+    color: var(--t);
+    background: #fff
+}
+
+a {
+    color: inherit
+}
+
+:focus-visible {
+    outline: 3px solid var(--l);
+    outline-offset: 3px
+}
+
+.w {
+    width: min(1120px, 100% - 3rem);
+    margin-inline: auto
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: .5rem;
+    padding-block: 1.5rem
+}
+
+nav a {
+    text-decoration: none;
+    margin-right: 1.5rem;
+    font-size: .95rem
+}
+
+header {
+    display: grid;
+    grid-template-columns: 1.35fr 1fr;
+    gap: 4rem;
+    align-items: center;
+    padding-block: 3rem 6rem
+}
+
+h1 {
+    font-size: clamp(2.5rem, 5.6vw, 4.6rem);
+    line-height: 1.04;
+    letter-spacing: -.04em;
+    font-weight: 800;
+    margin-bottom: 1.5rem
+}
+
+header p {
+    max-width: 32rem;
+    margin-bottom: 1.5rem;
+    color: #4b535b
+}
+
+h2 {
+    font-size: clamp(1.7rem, 3vw, 2.4rem);
+    letter-spacing: -.03em;
+    line-height: 1.15;
+    margin-bottom: 2.5rem
+}
+
+h3 {
+    font-size: 1.15rem;
+    line-height: 1.4
+}
+
+.btn {
+    display: inline-block;
+    background: var(--l);
+    color: var(--t);
+    font-weight: 700;
+    text-decoration: none;
+    padding: .85rem 1.6rem;
+    border-radius: 8px
+}
+
+.nota {
+    background: var(--c);
+    padding: 2rem;
+    border-radius: 4px;
+    border-top: 8px solid var(--t);
+    rotate: 1.2deg
+}
+
+.nota h2 {
+    font-size: 1.4rem;
+    margin: 0
+}
+
+.nota p {
+    margin-bottom: .8rem
+}
+
+label {
+    display: flex;
+    gap: .8rem;
+    padding: .7rem 0;
+    border-bottom: 1px dashed #9aa0a6;
+    cursor: pointer;
+    font-weight: 600
+}
+
+input {
+    accent-color: var(--l);
+    width: 1.1rem
+}
+
+.nota .btn {
+    display: block;
+    text-align: center;
+    margin-top: 1.5rem
+}
+
+section {
+    padding-block: 5rem
+}
+
+.linhas article {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    padding: 1.8rem 0;
+    border-top: 1px solid #d5d8da
+}
+
+.linhas h3 {
+    font-size: clamp(1.3rem, 2.4vw, 1.9rem)
+}
+
+.escuro {
+    background: var(--t);
+    color: #fff;
+    padding-block: 5rem
+}
+
+ol {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    list-style: none;
+    counter-reset: n
+}
+
+ol li {
+    border-top: 2px solid #ffffff33;
+    padding-top: 1rem
+}
+
+ol li::before {
+    counter-increment: n;
+    content: counter(n);
+    color: var(--l);
+    font-size: 2.5rem;
+    font-weight: 800;
+    display: block
+}
+
+ol b {
+    display: block
+}
+
+.proj {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem
+}
+
+.tela {
+    aspect-ratio: 4/3;
+    background: var(--c);
+    border-radius: 10px;
+    padding: 2rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 2fr 1fr;
+    gap: 1rem
+}
+
+.tela i {
+    background: #fff;
+    border-radius: 6px
+}
+
+.tela i:first-child {
+    grid-column: span 2;
+    background: var(--t)
+}
+
+.tela.b i:first-child {
+    background: var(--l)
+}
+
+figcaption {
+    margin-top: .8rem;
+    font-weight: 600
+}
+
+dl {
+    display: grid;
+    grid-template-columns: 1fr 3fr
+}
+
+dt,
+dd {
+    border-top: 1px solid #d5d8da;
+    padding: 1.5rem 0
+}
+
+dt {
+    font-weight: 700
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .7rem;
+    list-style: none;
+    margin-bottom: 1.5rem
+}
+
+.tags li {
+    border: 1px solid var(--t);
+    border-radius: 8px;
+    padding: .5rem 1.1rem;
+    font-weight: 600
+}
+
+footer h2 {
+    font-size: clamp(2rem, 5vw, 3.6rem);
+    max-width: 18ch
+}
+
+footer p {
+    margin-top: 1.5rem;
+    overflow-wrap: anywhere
+}
+
+footer p a {
+    margin-right: 1.5rem
+}
+
+@media(max-width:760px) {
+
+    header,
+    .proj,
+    .linhas article {
+        grid-template-columns: 1fr
+    }
+
+    .linhas article {
+        gap: .5rem
+    }
+
+    ol {
+        grid-template-columns: 1fr 1fr
+    }
+
+    dl {
+        grid-template-columns: 1fr
+    }
+
+    dd {
+        border: 0;
+        padding-top: 0
+    }
+
+    .nota {
+        rotate: none
+    }
+}
+
+details {
+    border-top: 1px solid #d5d8da;
+    padding: 1.2rem 0
+}
+
+summary {
+    font-weight: 700;
+    cursor: pointer
+}
+
+details p {
+    margin-top: .6rem
+}
+
+.tela {
+    position: relative
+}
+
+.tela::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 10px;
+    background: url(img/projeto1.jpg) center/cover
+}
+
+.tela.b::after {
+    background-image: url(img/projeto2.jpg)
+}
+
+.flutua {
+    display: none
+}
+
+@media(max-width:760px) {
+    .flutua {
+        display: block;
+        position: fixed;
+        right: 1rem;
+        bottom: 1rem;
+        box-shadow: 0 6px 20px #0004
+    }
+
+    footer {
+        padding-bottom: 7rem
+    }
+}
+
+.trilho {
+    height: 10px;
+    background: #ffffff22;
+    border-radius: 99px;
+    overflow: hidden
+}
+
+.trilho span {
+    display: block;
+    height: 100%;
+    width: 25%;
+    background: var(--l);
+    transition: width .5s
+}
+
+[data-etapa="2"] .trilho span {
+    width: 50%
+}
+
+[data-etapa="3"] .trilho span {
+    width: 75%
+}
+
+[data-etapa="4"] .trilho span {
+    width: 100%
+}
+
+.etapas {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr)
+}
+
+.etapas button {
+    font: inherit;
+    font-weight: 700;
+    color: #ffffff88;
+    background: none;
+    border: 0;
+    padding: 1rem 0;
+    text-align: right;
+    cursor: pointer
+}
+
+.etapas button:hover,
+.etapas [aria-pressed=true] {
+    color: #fff
+}
+
+.detalhe {
+    font-size: clamp(1.6rem, 4vw, 3rem);
+    line-height: 1.2;
+    font-weight: 800;
+    max-width: 20ch;
+    min-height: 2.4em;
+    margin-top: 2rem
+}
+
+@media(max-width:500px) {
+    .etapas {
+        font-size: .8rem
+    }
+}
+
+.tags+h3{margin-top:.5rem}
+h3+.tags{margin-top:.8rem}
+
+h1 mark{color:inherit;background:linear-gradient(transparent 65%,var(--l) 65%,var(--l) 92%,transparent 92%)}
+
+
+.topo{position:sticky;top:0;z-index:10;background:#fffffff0;border-bottom:1px solid #e3e5e7}
+.topo::after{content:"";position:absolute;left:0;bottom:-1px;height:3px;width:var(--lido,0%);background:var(--l)}
+.topo nav{align-items:center;padding-block:.8rem;gap:1rem}
+.marca,.topo .marca{display:flex;align-items:center;gap:.7rem;margin:0;line-height:1.25}
+.marca span{display:grid;place-items:center;width:44px;height:44px;background:var(--t);color:var(--l);font-weight:800;border-radius:12px;transition:rotate .3s}
+.marca:hover span{rotate:-8deg}
+.marca b{display:block}
+.marca small{display:flex;align-items:center;gap:.4rem;color:#4b535b;font-size:.75rem}
+.marca small::before{content:"";width:8px;height:8px;border-radius:50%;background:#1fa35b;animation:pulsar 2s infinite}
+@keyframes pulsar{50%{box-shadow:0 0 0 5px #1fa35b33}}
+.menu{display:flex;align-items:center;flex-wrap:wrap;gap:.3rem}
+.topo .menu a{margin:0;padding:.5rem .9rem;border-radius:99px;font-weight:600}
+.menu a:hover{background:var(--c)}
+.topo .menu .chamar{background:var(--t);color:#fff}
+html{scroll-padding-top:6rem}
+@media(prefers-reduced-motion:reduce){.marca small::before{animation:none}}
+
+header{padding-block:3rem}
+section{padding-block:3.5rem}
+.faixa{overflow:hidden;background:var(--t);color:var(--l);padding:1rem 0;font-weight:800;font-size:1.3rem;white-space:nowrap}
+.faixa div{display:flex;width:max-content;animation:correr 20s linear infinite}
+@keyframes correr{to{translate:-50% 0}}
+.topo{background:#fff}
+@media(prefers-reduced-motion:reduce){.faixa div{animation:none}}
+.faixa div{animation-duration:80s}
+
+.topo{transform:translateZ(0)}
+.topo::after{width:100%;transform-origin:left;transform:scaleX(var(--lido,0))}
+@media(max-width:500px){
+  .topo nav{padding-block:.5rem;gap:.4rem}
+  .marca small{display:none}
+  .marca span{width:36px;height:36px}
+  .topo .menu a{padding:.3rem .7rem;font-size:.9rem}
+}
