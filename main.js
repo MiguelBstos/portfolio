@@ -5,7 +5,7 @@ function atualizar() {
 }
 itens.forEach(i => i.onchange = atualizar); atualizar();
 const andamento = document.querySelector('.andamento');
-const textos = ['Entendo o negócio e o problema.', 'Combinamos escopo, prazo e valor.', 'Você acompanha cada etapa.', 'Revisão, publicação e orientação.'];
+const textos = ['Entendo o negócio e o problema.', 'Combinamos o projeto, prazo e valor.', 'Você acompanha cada etapa.', 'Revisão, publicação e orientação.'];
 andamento.querySelectorAll('button').forEach(b => b.onclick = () => {
   andamento.dataset.etapa = b.dataset.n;
   andamento.querySelector('.detalhe').textContent = textos[b.dataset.n - 1];
